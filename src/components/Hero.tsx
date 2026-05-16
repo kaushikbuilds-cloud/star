@@ -55,7 +55,7 @@ export function Hero() {
           {/* Main Title */}
           <motion.h1 
             variants={itemVariants} 
-            className="text-6xl md:text-7xl lg:text-8xl font-bold text-white leading-[0.95] mb-6"
+            className="text-5xl md:text-7xl lg:text-8xl font-bold text-white leading-[0.95] mb-6"
           >
             Crafting
             <br />
@@ -81,7 +81,7 @@ export function Hero() {
               href="#custom-design"
               whileHover={{ scale: 1.03, boxShadow: '0 20px 60px rgba(212, 175, 55, 0.4)' }}
               whileTap={{ scale: 0.97 }}
-              className="inline-flex items-center justify-center gap-2 bg-gold text-black px-8 py-4 text-sm font-bold uppercase tracking-[0.15em] transition-all duration-300"
+              className="inline-flex items-center justify-center gap-2 bg-gold text-black w-full sm:w-auto px-8 py-4 text-sm font-bold uppercase tracking-[0.15em] transition-all duration-300"
             >
               <span>✦</span>
               Start Custom Design
@@ -90,7 +90,7 @@ export function Hero() {
               href="#collections"
               whileHover={{ scale: 1.03 }}
               whileTap={{ scale: 0.97 }}
-              className="inline-flex items-center justify-center gap-2 border border-white/30 text-white px-8 py-4 text-sm font-medium uppercase tracking-[0.15em] hover:bg-white/10 hover:border-white/60 transition-all duration-300 backdrop-blur-sm"
+              className="inline-flex items-center justify-center gap-2 border border-white/30 text-white w-full sm:w-auto px-8 py-4 text-sm font-medium uppercase tracking-[0.15em] hover:bg-white/10 hover:border-white/60 transition-all duration-300 backdrop-blur-sm"
             >
               View Collections
               <span className="text-gold">→</span>

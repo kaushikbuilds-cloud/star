@@ -27,7 +27,7 @@ export function Footer() {
           {/* Brand */}
           <div className="lg:col-span-2">
             <div className="flex items-center mb-6 -ml-4">
-              <img src="/logo.png" alt="Star Designs Logo" className="h-32 w-auto object-contain drop-shadow-[0_0_20px_rgba(212,175,55,0.2)]" />
+              <img src="/logo.png" alt="Star Designs Logo" className="h-20 md:h-32 w-auto object-contain drop-shadow-[0_0_20px_rgba(212,175,55,0.2)]" />
             </div>
             <p className="text-white/40 mb-8 max-w-xs leading-relaxed text-sm">
               Tamil Nadu's premier custom fashion boutique. Crafting dream dresses with exquisite handwork and perfect fits — exclusively for women.

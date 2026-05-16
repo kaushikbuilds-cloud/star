@@ -39,7 +39,7 @@ export function Navbar() {
             className="flex-shrink-0 flex items-center group -ml-2"
             whileHover={{ scale: 1.02 }}
           >
-            <img src="/logo.png" alt="Star Designs Logo" className="h-20 w-auto object-contain py-1 drop-shadow-[0_0_15px_rgba(212,175,55,0.3)]" />
+            <img src="/logo.png" alt="Star Designs Logo" className="h-14 md:h-20 w-auto object-contain py-1 drop-shadow-[0_0_15px_rgba(212,175,55,0.3)]" />
           </motion.a>
           
           {/* Desktop Nav */}

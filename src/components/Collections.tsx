@@ -52,7 +52,7 @@ export function Collections() {
   };
 
   return (
-    <section id="collections" className="pt-28 pb-12 bg-cream-dark">
+    <section id="collections" className="pt-16 pb-12 md:pt-28 md:pb-12 bg-cream-dark">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <motion.div 
           initial={{ opacity: 0, y: 20 }}
@@ -140,7 +140,7 @@ export function Collections() {
               initial={{ scale: 0.95, y: 20 }}
               animate={{ scale: 1, y: 0 }}
               exit={{ scale: 0.95, y: 20 }}
-              className="bg-cream rounded-sm max-w-4xl w-full flex flex-col md:flex-row overflow-hidden max-h-[90vh]"
+              className="bg-cream rounded-sm max-w-4xl w-full flex flex-col md:flex-row overflow-y-auto max-h-[90vh]"
               onClick={e => e.stopPropagation()}
             >
               <div className="w-full md:w-1/2 h-64 md:h-auto overflow-hidden">
